@@ -1,0 +1,19 @@
+{
+  "name": "event-day-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "seed": "npx ts-node scripts/seedData.ts",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "npm run dev:server",
+    "build": "cd server && npm run build && cd ../client && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
