@@ -165,3 +165,12 @@ The client build outputs to `client/dist`, which can be served by any static hos
 
 - The server's CORS policy is open (`*`) for convenience. Restrict it before any public deployment.
 - The update endpoint has no authentication, so anyone who can reach the API can edit task status. Add auth if the app is exposed beyond a trusted network.
+
+## Git Activity Update
+
+This project was updated as part of a Git and GitHub practical activity.
+
+- Repository cloned using Git
+- Feature branch created
+- Source code modified
+- Changes committed and merged into main
